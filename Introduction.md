@@ -7,7 +7,7 @@
 1.    Roll No  :- 1630
 1.    Photo    :-
       
-      ![SADANAND](https://user-images.githubusercontent.com/97239682/148684180-c672bdba-02d0-48ed-ac7c-8c1231f9316b.jpg=250x250)
+![SADANAND](https://user-images.githubusercontent.com/97239682/148684180-c672bdba-02d0-48ed-ac7c-8c1231f9316b.jpg)
 1.    Hobby    :- Playing Football 
 ***
  #   GROUP NO:- 
