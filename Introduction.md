@@ -13,6 +13,4 @@
 
  #   GROUP NO:- 
     
-   Sl NO     Student's Name  Student"s Address  Student"s Hobby  Roll No
-***
 
